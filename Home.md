@@ -1,1 +1,1 @@
-Welcome to the skill-docker wiki!
+1. Телеграм-канал по Docker [ссылка](https://t.me/docker_ru)
