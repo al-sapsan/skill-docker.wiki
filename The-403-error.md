@@ -6,6 +6,7 @@ The 403 error indicates that your access to the repository is restricted. Here a
 
    ```bash
    git remote set-url origin https://<your-username>:<your-token>@github.com/al-sapsan/skill-linux.git
+
    ```
    
    Replace `<your-username>` and `<your-token>` with your actual GitHub username and personal access token (PAT). Ensure you use a token with repo permissions.
